@@ -8,7 +8,6 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class ProductoRepositorioInseguro {
-    // NO USAR EN PRODUCCIÓN! Solo demuestra la vulnerabilidad
     public List<Producto> buscarPorNombreInseguro(String nombreBuscado) throws SQLException {
         String sql = "SELECT id, nombre, precio, stock FROM productos WHERE nombre = '" + nombreBuscado + "'";
         List<Producto> resultado = new ArrayList<>();
